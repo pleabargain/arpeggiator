@@ -53,3 +53,38 @@ desktop.ini
 .idea/
 .vscode/
 *.swp
+
+# ---- OS and editor files ----
+*.swo
+*~
+
+# ---- Logs and temporary files ----
+*.tmp
+*.bak
+
+# ---- Python: bytecode ----
+*$py.class
+
+# ---- Python: virtual environments and installed libraries (install from requirements instead) ----
+venv*/
+*-env/
+env.bak/
+.Python
+site-packages/
+pip-wheel-metadata/
+
+# ---- Python: packaging and build output ----
+*.egg
+.eggs/
+wheels/
+
+# ---- Python: test, coverage and tool caches ----
+.ruff_cache/
+.tox/
+.nox/
+.coverage.*
+.hypothesis/
+
+# ---- Python: notebooks and local databases ----
+*.sqlite3
+*.sqlite
